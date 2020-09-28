@@ -1,5 +1,3 @@
-## To-Do
-
 * 	[x] Logger (Console, File)
 * 	[x] RESTful Web Service (CRUD)
 * 	[x] [Content Negotiation](https://spring.io/blog/2013/05/11/content-negotiation-using-spring-mvc)
