@@ -1,0 +1,1 @@
+![EER Diagram](https://raw.githubusercontent.com/Spring-Boot-Framework/Spring-Boot-Application-Template/master/images/SBAT-EER-Diagram.png)
